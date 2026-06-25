@@ -1,0 +1,22 @@
+{
+  "hero": {
+    "title": "Karen Sakht System",
+    "subtitle": "Over 21 Years of IT Excellence & Hardware Engineering"
+  },
+  "office": {
+    "title": "Karen Office - Sin Sin Cartridges",
+    "subtitle": "Our product is cartridges, but we build software to eliminate them for a greener planet."
+  },
+  "game": {
+    "title": "Karen Game",
+    "subtitle": "Our Business is Not a Game. Elite assembly and supreme hardware."
+  },
+  "software": {
+    "title": "Software Solutions & Smart Warranty",
+    "subtitle": "Shifting from hardware to B2B SaaS. Providing absolute transparency."
+  },
+  "meta": {
+    "siteTitle": "Karen Sakht System",
+    "setupComplete": "Initial setup complete — ready for next step"
+  }
+}
